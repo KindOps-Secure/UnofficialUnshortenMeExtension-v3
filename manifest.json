@@ -3,12 +3,13 @@
   "description": "Unofficial Unshorten.me Chrome Extension. ",
   "version": "0.1",
   "permissions": [
-    "contextMenus",
-    "https://unshorten.me/"
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "https://unshorten.me/*"
   ],
   "background": {
-    "persistent": false,
-    "scripts": ["unshortenme.js"]
+    "service_worker": "unshortenme.js"
   },
   "icons": {
           "16": "favicon.png",
@@ -16,5 +17,5 @@
           "48": "favicon.png",
           "128": "favicon.png"
         },
-  "manifest_version": 2
+  "manifest_version": 3
 }
